@@ -204,3 +204,7 @@ h2 { font-weight: 900; font-size: clamp(30px, 4.6vw, 52px); line-height: 1.08; l
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+.socials { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; margin: 14px 0 4px; }
+.socials a { text-decoration: none; font-size: 14px; letter-spacing: .08em; opacity: .8; }
+.socials a:hover { color: var(--amber); opacity: 1; }
