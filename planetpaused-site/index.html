@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planet Paused · Pause the planet. Change one thing.</title>
+  <meta name="description" content="Planet Paused shows what would really happen if one thing on Earth stopped, and when a small version of it already did. Fact-checked what-if videos with sources on screen.">
+  <meta property="og:title" content="Planet Paused">
+  <meta property="og:description" content="Pause the planet. Change one thing. Fact-checked what-if videos.">
+  <meta name="theme-color" content="#0B1A2E">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Planet Paused home">
+      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <span>PLANET PAUSED</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#videos">Videos</a>
+      <a href="#how">How we work</a>
+      <a href="#facts">Fact-checking</a>
+      <a href="#suggest" class="pill">Suggest a pause</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="chip" aria-live="polite"><span class="dot"></span><span id="chip-label">SECOND 1</span></div>
+      <div class="hero-inner">
+        <button class="globe" id="globe" aria-pressed="true" aria-label="Pause or play the planet">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <circle cx="100" cy="100" r="92" fill="#1F8A8A"/>
+            <g class="land" fill="none" stroke="#2BB3A3" stroke-width="10" stroke-linecap="round">
+              <path d="M22 76c22 8 38-4 56 6s12 28 34 26 22-20 50-12"/>
+              <path d="M28 136c20-6 32 6 52 0s30-18 58-6"/>
+              <path d="M60 40c14 6 28 0 40 6"/>
+            </g>
+            <g class="bars" fill="#F4EFE6">
+              <rect x="74" y="62" width="18" height="76" rx="5"/>
+              <rect x="108" y="62" width="18" height="76" rx="5"/>
+            </g>
+            <path class="play" d="M80 60 L142 100 L80 140 Z" fill="#F4EFE6"/>
+          </svg>
+        </button>
+        <p class="kicker">Pause the planet. Change one thing.</p>
+        <h1>What if you woke up and it was <span class="amber">gone?</span></h1>
+        <p class="lede">Planet Paused is the channel that shows what would <em>really</em> happen, and when it already did. One thing stops. We follow it second by second, with every number sourced on screen.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="https://www.youtube.com/@PlanetPausedOfficial" target="_blank" rel="noopener">Watch on YouTube</a>
+          <a class="btn ghost" href="#videos">See the videos</a>
+        </div>
+        <p class="handle">@PlanetPausedOfficial</p>
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section class="section" id="videos">
+      <h2><span class="pause-ico">⏸</span> PAUSED so far</h2>
+      <p class="section-lede">Each video starts with the normal world for half a second. Then: click.</p>
+
+      <div class="cards">
+        <article class="video-card ocean">
+          <div class="thumb">
+            <div class="split">
+              <div class="before"><span>BEFORE</span></div>
+              <div class="after"><span>1 SEC LATER</span></div>
+            </div>
+            <span class="badge">✓ Fact-checked</span>
+          </div>
+          <div class="body">
+            <p class="series">⏸ PAUSED: The Oceans</p>
+            <h3>What if every ocean vanished?</h3>
+            <p>Forget the beaches. That's not the scary part. Walk the dry seabed, find out how deep the deepest point really goes, then see what disappearing oceans would do to weather, food and the air.</p>
+            <ul class="stats">
+              <li><b data-count="71">0</b><b>%</b><span>of Earth's surface is ocean</span><i>SOURCE: NOAA</i></li>
+              <li><b data-count="97">0</b><b>%</b><span>of Earth's water is in the ocean</span><i>SOURCE: USGS</i></li>
+              <li><b>~</b><b data-count="11">0</b><b> km</b><span>deep at Challenger Deep</span><i>SOURCE: NOAA</i></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="video-card people">
+          <div class="thumb">
+            <div class="night">
+              <span class="window w1"></span><span class="window w2"></span><span class="window w3"></span>
+              <span class="walker" aria-hidden="true"></span>
+            </div>
+            <span class="badge">✓ Fact-checked</span>
+          </div>
+          <div class="body">
+            <p class="series">⏸ PAUSED: Everyone</p>
+            <h3>What if you woke up… and everyone was gone?</h3>
+            <p>7:02 a.m. Your alarm goes off. The street is silent. Nobody answers your calls. Follow one person through an empty city, from the first hour to the night the lights start going out.</p>
+            <ul class="timeline" aria-label="Story timeline">
+              <li>HOUR 1</li><li>NIGHT 1</li><li>DAY 2</li><li>NIGHT 2</li><li>DAY 3</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="section alt" id="how">
+      <h2>How every video works</h2>
+      <ol class="pillars">
+        <li><span class="num">01</span><h3>⏸ The PAUSED series</h3><p>One thing stops. The title tells you exactly what: <em>PAUSED: The Oceans</em>, <em>PAUSED: Everyone</em>.</p></li>
+        <li><span class="num">02</span><h3>Grounded topics</h3><p>Things you rely on every day that could plausibly stop: bees, sand, GPS, the power grid, rain, satellites. Not sci-fi spectacle.</p></li>
+        <li><span class="num">03</span><h3>You are inside it</h3><p>Told in second person. It's your alarm, your street, your phone that goes quiet.</p></li>
+        <li><span class="num">04</span><h3>Reality Check</h3><p>Before the end, a real event where a small version already happened. Because some of these aren't just theory.</p></li>
+        <li><span class="num">05</span><h3>Sources on screen</h3><p>Every number appears with its source tag, so you can check it yourself.</p></li>
+      </ol>
+    </section>
+
+    <!-- FACTS -->
+    <section class="section" id="facts">
+      <div class="facts">
+        <div>
+          <h2>Our one rule:<br><span class="amber">if it isn't clear, it's out.</span></h2>
+          <p>Every script comes with a fact sheet that names a source for every number. Lines that sound dramatic but can't be verified get cut, even good ones. Diagrams that aren't to scale say so.</p>
+          <p>People and animals appear as gentle silhouettes. Real events in a Reality Check are told with care, never for shock.</p>
+        </div>
+        <div class="stat-demo" aria-hidden="true">
+          <div class="stat-card">
+            <span class="big">✓</span>
+            <span class="sub">Fact-checked</span>
+            <span class="src">SOURCES ON SCREEN</span>
+          </div>
+          <p class="src-list">NOAA · USGS · FAO · UNESCO · UCAR · UNCTAD · WoRMS</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUGGEST -->
+    <section class="section alt" id="suggest">
+      <h2>What should we pause next?</h2>
+      <p class="section-lede">Tap one, or tell us your own in the comments. If your idea becomes a video, we credit you on screen.</p>
+      <div class="ideas" role="group" aria-label="Topic ideas">
+        <button>Bees</button><button>Sand</button><button>GPS</button><button>The power grid</button>
+        <button>Rain</button><button>Satellites</button><button>Fertiliser</button><button>The internet</button>
+      </div>
+      <p class="pick" id="pick" aria-live="polite"></p>
+      <div class="cta-row center">
+        <a class="btn primary" href="https://www.youtube.com/@PlanetPausedOfficial" target="_blank" rel="noopener">Comment on YouTube</a>
+        <a class="btn ghost" href="https://www.tiktok.com/@planetpausedofficial" target="_blank" rel="noopener">TikTok</a>
+        <a class="btn ghost" href="https://www.instagram.com/planetpausedofficial" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="end-card">
+      <img src="assets/logo.svg" alt="" width="64" height="64">
+      <p class="end-name">PLANET PAUSED</p>
+      <p class="end-q">What should we make disappear next?</p>
+      <a class="handle-pill" href="https://www.youtube.com/@PlanetPausedOfficial" target="_blank" rel="noopener">@PlanetPausedOfficial</a>
+      <p class="badge-sm">✓ Fact-checked · sources on screen</p>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Planet Paused</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
