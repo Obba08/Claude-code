@@ -1,5 +1,7 @@
 # Planet Paused website
 
+Live address: https://www.planetpausedofficial.com
+
 The official site for @PlanetPausedOfficial. It's a static site with no build step: open `index.html` or host the folder anywhere (GitHub Pages, Netlify, Cloudflare Pages).
 
 - `index.html`: the page (hero, PAUSED videos, how we work, fact-checking, suggest a pause, end-card footer)
